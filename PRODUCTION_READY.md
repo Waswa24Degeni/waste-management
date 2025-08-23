@@ -107,6 +107,10 @@ waste management/
 
 **System is fully functional and ready for real-world deployment.**
 
+### 🔒 REPOSITORY PRIVACY
+
+**Want to make this repository private?** This is a GitHub repository setting, not a code change. See our [Repository Privacy Guide](REPOSITORY_PRIVACY_GUIDE.md) for step-by-step instructions on changing your repository visibility settings.
+
 ---
 Generated on: August 8, 2025
 By: CodeUnion Software Tanzania
